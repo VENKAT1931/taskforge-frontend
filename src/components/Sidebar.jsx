@@ -43,9 +43,7 @@ const handleLogout = () => {
     </Link>
 )}
 
-      <Link to="/settings" className="sidebar-link">
-        ⚙️ Settings
-      </Link>
+      
 
       <div
   className="sidebar-logout"
