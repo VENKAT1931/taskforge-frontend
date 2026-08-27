@@ -1,0 +1,101 @@
+/* ===========================
+   Dashboard Layout
+=========================== */
+
+.dashboard-layout{
+    display:flex;
+}
+
+/* ===========================
+   Main Content
+=========================== */
+
+.dashboard-content{
+    flex:1;
+    padding:30px;
+    background:#f4f6f9;
+    min-height:calc(100vh - 70px);
+}
+
+/* ===========================
+   Headings
+=========================== */
+
+.dashboard-title{
+    font-size:38px;
+    font-weight:bold;
+    color:#222;
+    margin-bottom:15px;
+}
+
+.dashboard-divider{
+    margin-bottom:25px;
+}
+
+.dashboard-heading{
+    font-size:32px;
+    color:#1f2937;
+    margin-bottom:30px;
+}
+
+/* ===========================
+   User Info
+=========================== */
+
+.dashboard-info{
+    font-size:20px;
+    margin-bottom:15px;
+    color:#333;
+}
+
+/* ===========================
+   Success Message
+=========================== */
+
+.dashboard-success{
+    margin-top:35px;
+    font-size:24px;
+    color:#16a34a;
+}
+
+.dashboard-message{
+    margin-top:10px;
+    font-size:18px;
+    color:#555;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:768px){
+
+    .dashboard-layout{
+        flex-direction:column;
+    }
+
+    .dashboard-content{
+        padding:20px;
+    }
+
+    .dashboard-title{
+        font-size:30px;
+    }
+
+    .dashboard-heading{
+        font-size:24px;
+    }
+
+    .dashboard-info{
+        font-size:18px;
+    }
+
+    .dashboard-success{
+        font-size:20px;
+    }
+
+    .dashboard-message{
+        font-size:16px;
+    }
+
+}

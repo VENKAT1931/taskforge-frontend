@@ -1,0 +1,66 @@
+/* ===========================
+   Sidebar
+=========================== */
+
+.sidebar{
+    width:220px;
+    min-height:calc(100vh - 60px);
+    background:#1e293b;
+    color:white;
+    padding:20px;
+    box-sizing:border-box;
+    display:flex;
+    flex-direction:column;
+}
+
+.sidebar-title{
+    margin-bottom:30px;
+}
+
+/* ===========================
+   Links
+=========================== */
+
+.sidebar-link{
+    text-decoration:none;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:10px;
+    transition:.3s;
+    display:block;
+}
+
+.sidebar-link:hover{
+    background:#334155;
+}
+
+/* ===========================
+   Logout
+=========================== */
+
+.sidebar-logout{
+    margin-top:auto;
+    color:#f87171;
+    cursor:pointer;
+    padding:12px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.sidebar-logout:hover{
+    background:#334155;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .sidebar{
+        width:100%;
+        min-height:auto;
+    }
+
+}
