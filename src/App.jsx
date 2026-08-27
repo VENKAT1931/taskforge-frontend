@@ -6,7 +6,7 @@ import CreateTask from "./pages/CreateTask";
 import MyTasks from "./pages/MyTasks";
 import AllTasks from "./pages/AllTasks";
 import EditTask from "./pages/EditTask";
-
+import Users from "./pages/Users";
 function App() {
   return (
     <BrowserRouter>
@@ -18,6 +18,7 @@ function App() {
         <Route path="/my-tasks" element={<MyTasks />} />
         <Route path="/all-tasks" element={<AllTasks />} />
         <Route path="/edit-task/:id" element={<EditTask />} />
+        <Route path="/users" element={<Users />} />
         
       </Routes>
     </BrowserRouter>
